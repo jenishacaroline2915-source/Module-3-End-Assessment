@@ -1,0 +1,489 @@
+{
+  "users": [
+    {
+      "name": "Jenisha",
+      "email": "jeni@gmail.com",
+      "password": "1234567",
+      "phone": "8344255827",
+      "role": "instructor",
+      "avatar": "blob:http://localhost:5173/01ccebf1-3e3c-4ced-8644-4908d064280b",
+      "id": "2tRGKke_lxs"
+    },
+    {
+      "name": "Jesintha",
+      "email": "jesi@gmail.com",
+      "password": "012345",
+      "phone": "9876543210",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/4352936c-ae08-4f69-9c08-16e7c943614a",
+      "id": "E0mH6XUVTXg"
+    },
+    {
+      "name": "Sharon",
+      "email": "sha@gmail.com",
+      "password": "1234567",
+      "phone": "9632145870",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/9d05c7d5-1473-4ba9-8f86-e76c04a67b63",
+      "id": "cRgiPsreJ00"
+    },
+    {
+      "name": "Oliver",
+      "email": "oliver@gmail.com",
+      "password": "098765",
+      "phone": "9874563210",
+      "role": "instructor",
+      "avatar": "https://i.pravatar.cc/150?u=oliver@gmail.com",
+      "id": "0xzSX6t8cfw"
+    },
+    {
+      "name": "Caroline",
+      "email": "caro@gmail.com",
+      "password": "123456",
+      "phone": "8344255827",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/4da02b40-ee6d-4780-b6cd-a6429add4e7a",
+      "id": "AUchvmmtH-o"
+    },
+    {
+      "name": "caroline",
+      "email": "caro@gmail.com",
+      "password": "123456",
+      "phone": "9876543210",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/37556241-3795-4ce7-983f-e6920148847f",
+      "id": "0DB4Bac_bZY"
+    },
+    {
+      "name": "anjali",
+      "email": "anjali@gmail.com",
+      "password": "1234567",
+      "phone": "9874563210",
+      "role": "instructor",
+      "avatar": "blob:http://localhost:5173/a92cf736-3370-4f5a-b6a2-e018098c47b5",
+      "id": "gz1jnDOENH8"
+    },
+    {
+      "name": "sha",
+      "email": "sha@gmail.com",
+      "password": "123456",
+      "phone": "123456",
+      "role": "student",
+      "avatar": "https://i.pravatar.cc/150?u=sha@gmail.com",
+      "id": "yMUMHj5tVEs"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "React Complete Guide",
+      "description": "Master React from basics to advanced including hooks, routing and projects",
+      "price": 499,
+      "rating": 4.6,
+      "instructor": "John Doe",
+      "image": "https://img-c.udemycdn.com/course/750x422/567828_67d0.jpg",
+      "video": "https://www.youtube.com/embed/dGcsHMXbSOA",
+      "category": "Development",
+      "lessons": [
+        "Intro",
+        "Components",
+        "Hooks",
+        "Routing",
+        "Projects"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "JavaScript Mastery",
+      "description": "Deep dive into JavaScript, ES6+, async programming, and DOM manipulation.",
+      "price": 399,
+      "rating": 4.7,
+      "instructor": "Angela Yu",
+      "image": "https://img-c.udemycdn.com/course/750x422/851712_fc61_6.jpg",
+      "video": "https://www.youtube.com/embed/PkZNo7MFNFg",
+      "category": "Development",
+      "lessons": [
+        "Basics",
+        "DOM",
+        "ES6",
+        "Async JS",
+        "Projects"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Full Stack Web Dev",
+      "description": "Learn frontend and backend with real-world full-stack projects.",
+      "price": 699,
+      "rating": 4.8,
+      "instructor": "Maximilian",
+      "image": "https://img-c.udemycdn.com/course/750x422/1565838_e54e_16.jpg",
+      "video": "https://www.youtube.com/embed/nu_pCVPKzTk",
+      "category": "Development",
+      "lessons": [
+        "HTML",
+        "CSS",
+        "JS",
+        "Node",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Python Bootcamp",
+      "description": "Complete Python course covering basics, OOP, and automation.",
+      "price": 499,
+      "rating": 4.5,
+      "instructor": "Jose Portilla",
+      "image": "https://img-c.udemycdn.com/course/750x422/629302_8a2d_2.jpg",
+      "video": "https://www.youtube.com/embed/_uQrJ0TkZlc",
+      "category": "Development",
+      "lessons": [
+        "Basics",
+        "OOP",
+        "Automation",
+        "Projects"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "UI/UX Design Masterclass",
+      "description": "Design stunning UI/UX using Figma and real-world case studies.",
+      "price": 349,
+      "rating": 4.4,
+      "instructor": "Sarah Johnson",
+      "image": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e",
+      "video": "https://www.youtube.com/embed/c9Wg6Cb_YlU",
+      "category": "Design",
+      "lessons": [
+        "Figma",
+        "UX Principles",
+        "Wireframes",
+        "Prototyping"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Data Science & Machine Learning",
+      "description": "Learn data analysis, ML algorithms, and AI fundamentals.",
+      "price": 799,
+      "rating": 4.7,
+      "instructor": "Andrew Ng",
+      "image": "https://img-c.udemycdn.com/course/750x422/903744_8eb2.jpg",
+      "video": "https://www.youtube.com/embed/X3paOmcrTjQ",
+      "category": "Development",
+      "lessons": [
+        "Pandas",
+        "ML",
+        "AI",
+        "Projects"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Node.js API Development",
+      "description": "Build REST APIs using Node, Express, JWT, and MongoDB.",
+      "price": 449,
+      "rating": 4.6,
+      "instructor": "Brad Traversy",
+      "image": "https://img-c.udemycdn.com/course/750x422/1879018_95b6.jpg",
+      "video": "https://www.youtube.com/embed/Oe421EPjeBE",
+      "category": "Development",
+      "lessons": [
+        "Express",
+        "JWT",
+        "MongoDB",
+        "Auth"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Cyber Security Fundamentals",
+      "description": "Learn ethical hacking, security tools, and network protection.",
+      "price": 599,
+      "rating": 4.5,
+      "instructor": "David Bombal",
+      "image": "https://img-c.udemycdn.com/course/750x422/1463348_52a4.jpg",
+      "video": "https://www.youtube.com/embed/3Kq1MIfTWCE",
+      "category": "Development",
+      "lessons": [
+        "Basics",
+        "Networking",
+        "Security Tools"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Android App Development",
+      "description": "Build Android apps using Kotlin and modern UI techniques.",
+      "price": 499,
+      "rating": 4.4,
+      "instructor": "Google Dev Team",
+      "image": "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb",
+      "video": "https://www.youtube.com/embed/fis26HvvDII",
+      "category": "Development",
+      "lessons": [
+        "Kotlin",
+        "UI",
+        "Apps"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "DevOps Essentials",
+      "description": "Master Docker, CI/CD pipelines, and cloud deployment.",
+      "price": 699,
+      "rating": 4.6,
+      "instructor": "DevOps Pro",
+      "image": "https://img-c.udemycdn.com/course/750x422/1565838_e54e_16.jpg",
+      "video": "https://www.youtube.com/embed/0yWAtQ6wYNM",
+      "category": "Business",
+      "lessons": [
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "AI Engineer Bootcamp 2026",
+      "description": "Master AI, ML, NLP with real-world projects.",
+      "price": 529,
+      "rating": 4.6,
+      "instructor": "Andrew Ng",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Development",
+      "lessons": [
+        "AI Intro",
+        "ML",
+        "Deep Learning",
+        "NLP"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Graphic Design Bootcamp",
+      "description": "Learn Photoshop, Illustrator and branding design.",
+      "price": 399,
+      "rating": 4.5,
+      "instructor": "Emily Clark",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Design",
+      "lessons": [
+        "Photoshop",
+        "Illustrator",
+        "Branding"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Digital Marketing Mastery",
+      "description": "SEO, Ads, Social media marketing and growth strategies.",
+      "price": 599,
+      "rating": 4.5,
+      "instructor": "Neil Patel",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Business",
+      "lessons": [
+        "SEO",
+        "Ads",
+        "Social Media"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Startup Business Strategy",
+      "description": "Learn how to build and scale startups.",
+      "price": 699,
+      "rating": 4.6,
+      "instructor": "Elon Mentor",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Business",
+      "lessons": [
+        "Idea",
+        "Funding",
+        "Scaling"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Advanced CSS & Animations",
+      "description": "Master animations, flexbox, grid, and responsive design.",
+      "price": 449,
+      "rating": 4.7,
+      "instructor": "Kevin Powell",
+      "image": "https://images.unsplash.com/photo-1505685296765-3a2736de412f",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Design",
+      "lessons": [
+        "Flexbox",
+        "Grid",
+        "Animations"
+      ]
+    },
+    {
+      "title": "Software Testing",
+      "price": "999",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYySVA_0b2zpSH2YahrV5KyZfj8lGPVxPj-w&s",
+      "description": "Quality Assurance & Reliability,Requirement Validation,Risk Mitigation,Continuous Improvement",
+      "rating": 4.5,
+      "instructor": "You",
+      "category": "Development",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "lessons": [
+        "Intro",
+        "Content",
+        "Project"
+      ],
+      "id": "hTtMzLk9lmA"
+    },
+    {
+      "title": "Full Stack Development[MERN]",
+      "price": "999",
+      "image": "https://cdn2.percipio.com/public/b/7604763e-d5c6-4f38-8a67-a4a8bcae2df2/image001.jpg",
+      "description": "Frontend,Backend",
+      "rating": 4.5,
+      "instructor": "You",
+      "category": "Development",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "lessons": [
+        "Intro",
+        "Content",
+        "Project"
+      ],
+      "id": "sTGg5tCzo08"
+    },
+    {
+      "title": "canva",
+      "price": "799",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8aR9bsaOd2toL853A8ce27iTKYiIo6tac7g&s",
+      "description": "designing,marketing",
+      "category": "Design",
+      "rating": 4.5,
+      "instructor": "anjali",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "lessons": [
+        "Intro",
+        "Content",
+        "Project"
+      ],
+      "id": "gRXveB-2x94"
+    },
+    {
+      "title": "Photoshop",
+      "price": "1199",
+      "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSExIVFRUVGBUVFxUWFxgVFxcVFxUXFxcXGBcYHSggGBslGxcVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OGxAQGy0mICUtLS0tLjAtLS0tLS0tLS0tLSstLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAKgBLAMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAEAAIDBQYBBwj/xABMEAABAwIDBQUCCQgJAQkAAAABAAIRAwQSITEFQVFhcQYTIoGRobEHFBUywcLR4fAjM0JiZHKS0hYXUlNUgrLT8bMkJTVDRJOio8P/xAAaAQACAwEBAAAAAAAAAAAAAAAABAEDBQIG/8QAMBEAAgIBBAEBBQYHAAAAAAAAAAECAxEEEiExQRMyUWGh8AUiM1KR4RQjQnGBsdH/2gAMAwEAAhEDEQA/APIqQRNMKGkEUwK9FQ9oT4SaE+FIDIXCFJCaQggjITHBSkJpCgkiITSFIQmkKAIiE0hSEKWhbYhO5SlkhyUVlkFBgLoPOOZjIeqn+LO3yOSOpbPaBid7dOOXkuVr+MgAeZldbcLkodjk/ug3xTiPXVL4vKJZdNOTm+Y+kKapTA09inCK3KS7K91Ib81G+1B0yVsLWBMSVyhRLpkZD3owR6mOUZ5zIMHcmwjNoD8o6Pwd6ZbWxeSBuBPp/wAhV4HVL7uWDYVyEZWsqjBLmEDjuUACMApJrgvdg2eAuLvnFpAHDQx1yUW1nOA0yOp+hG0bptUAs8JyxN4E8OIR1O2LgS7gclbjjgznY1PdLs1GyaQbSDBo2G+QaAEBtOxwnE3RN7KX+JzqJGjZB3ENIEdfEtHe0Bos+yThLk6SMnSg+aibaw4xvVhc2BZm3MD1Cgc7IOCG88ouiGULLGCSJG7hlvKZW2JOgPlmParqxc11BhbER4uTt4Pmj6DAWAfiDnKzbLpRZpVVxawZ6xsDTBBMzu92fr6ojaVtAY8bwB5gfcfRWtS135wpNpWv/Z2jofUz9KVnflpsdhXhYRj20syeRQF3TnLorq7Aa2BvVPcviT5JiqzdLKG4V4WCrvn5wNFXF54oyucigCcitOHRXY+RlRyiKeg61Uzkr4rItZNQWWPpBFUwh6QRTFcjLZI0J0LgTlJByE0hPXCEARkJpCeU0oAjKYQpCE0hQSREKwtAHUiDuLZ6SfuQJCktamF3I+E+f3wfJTF4ZXbHMS6ux4R5x6oOnaFx0gbyRuVq3wU2zmYJJ6mQFXXF248lbJJdiVbk+IhDbSWwyCc5jX2pjLR4MkkAaDLXmhbeu4HLUZow3xcJP3oWGRKNkeuSaypmSDm3MxzRd3R8LQ3LLXnJlD7Pq5PPJp8pP3I6xrBww7wSfXNSUTbTz7ijfsUunPD7Z9qbYbIe1+IuyEzlqOHRXNaqNFH30ENRtR369mMBjqPgBMZ+7QD2KruNlicgI6aK8B8DZ3HRA3DpMzlwUPsqrn7gC02XheDIw7+PIKwvKkMMau06f8J1JmUnemnxOa3+0Q0Hm4gKWsIj1d0uS77IbHfT/KvgYmiBvAJBE89Mlon0w50nQfgBduG4RA0GUngMgoHXIDeMe9YF9zk8s0I4TJqhA0yCq7nZmN0tAE68OscU59ySrK2EDySzscFkarW5lbZ7B7t/eF+UEFsa8N6P7yHSNOCMtafeVA3VrRJ+geqtn0WNHzQQN0ZT0Sl2p/qmaFNWegNluHNaTpHrmge0NXIMGpz6BGXF3Gazu1brVzjmcuiy3f6ksRNemrHLKa9MlZ++reIgK8qOkScgM+g+9ZZ9SS53UrZ0R3ZwQXNTchoXXFD16q3q4N8CVskuX2PqPyMIMtUok65Jd2UyoYXYhYpWsdSCJYEPSRLECZIAnhNanLogS4U5NKgBhCaQpCmOQBGU0p5TSFBJGQm6KQhMIQBesr46beMEf5hEj2BCupxmfxwQdpWI8OocRl+tujn9y9RsOy1rZW7bvbFTAHRgt2zjcYya4N8TnaZNyG8qxzWORRUyUsR6PNMIDpxD3bk2pkeS9EHwrWlE4bTZdJlPi8tY48yGNPtJUn9cn7Fb/wATv5Fzz7izavLMFZ3AbBkQRhOf45K32WxpJfOTQ7eI0ge9ab+uT9iofxO/kSHwy/sVD+J38i6UpLwU2adS6l8iosrQFge7VxMdPsUFVsu8IAV//XN+xUP4nfyJf1zfsVD+J38isVr/ACiz0Dbz6ny/cpe5c8gfojV26d8cShbl4nCPJaT+uc/4Oh/E7+Rc/rl/YqH8Tv5EO1/l+ZzH7Pw/b+RmrmuGtiQTvP2IG1vj3jDqQ5rh1a4H6FtafwxNJh1lQj94/SxWljV2NtPWg21rHSpTwtBceJaAD/naqZzk3nBZDQKK4ll/oVu17w4zn4TmOibsms2o4tduBIHEyB9Kru1uxrize6lW8THBz6NUZNMat/VMat807YnZ26IbVe5tIGCA+S8tPFo0kcTOiwdWowi23g706nv2uJq7SxE5AAnfwCLutnwQA+Bvyz8lJsmlDZccTQ0sLtMRkZKvu9py4iYMrEu1DSWOTZpgvJc2Vu2lAAPizJOpyy/HNdqukTuCombVc456hFsvJHBZ+otlPtcGvRXjogvHH8buiz20mS8A5xoOLj9AyV1eXQHXhw5lZq7uhSxVHnxOmOMcG/arNLCTfxHlhIq9vX0TSZ/ndz/sjl/wqAnIqa7qySd7iShnnJem01W1JCVlnLYM9dYwNGM67lOGBoxO8goQcWZ0WpGXBEq+c+fH/SGmJzPl9q44IkMlV91V8WWgyV0MyZW4xqiTUkS1D0kS1WIxCQJwXAuqSBLi6VwoAaU0p5TCoAYU0pxTVBI0phCkKaUAbz4HdkU6lzVu635uyYKuemM4iHc8LWPPXCsZ2s7SVdo3L7moTBJFJm6nSnwtA4xmTvJK3/YfLYO1yMjFQTy7hv2leTs0CILMjmx4iOSSSV5SJJJJACSSSQQJJJJACRFjePpPD2GCPQ8ih0lBJ9H/AAfbbF9ad27NzAHMngMoPQ5dCFQ31+Kjoc9zRMnDGI8Rnoqz4Bqh70jdFT6izHaLb816zBS+bVqtBnLwvcNI5cV5/wC1tI7JRcRmM+OTY7V7S0mMFNhwtaIHU8T6+qyl52ga8YWy5w0IGnVZG8u3uzJ8hoj7APDQWkNbAJdzOaRWhjBbpPLOo2Nmn2ZUuX5udgZxdBJ6A+/3p+2+0rqOFlOC4wS4yYGmQ4lVLbktaXF+Lfv9TKz1WqXOLjmSZUV6WNk8ySwh+GocY7Ymlp7YrP1fB5ABB3eJzsTiSeJM+SAp1DqNyP7wOEjU7uBVyr2y+6jQg3NYBagUdOnnnoM0dTtiSpnUmtCdrykMLSNvdIpbhheZ0Cexm4aBWLoiToqi+uSThGQ9/VOVJ2cLort21ct5b+v0IbutOTdPeoW0lM0ADqmFp5rUrgorCEHJyeR9JENQ9JEsSyMgkanLgXVJAlxOXCgBhCaU8ppUARlNKeU0qAGlNhPhKEEnovYsf9wbW6VP+gxeTM0C9b7Hf+A7W6VP+gxeSM0CmvtnFvSHLU9idlUa4q96zFhwRm4ROKdCOAWWW1+DnSt1Z9ZO6WKlakxHVycam19cl4OzFn/cN/if/Mm1eytm7/yY5tc8fSgu3d3Up0qZpvcwl5BLSWyMJ4LJ2faO6puBFVzhva84geWenknrbaa57HD/AEI0032Q3xn82Wu3ux5ptNSi4vaMyw/OA4tI+d7+qyi9isrkVKbKgEB7WvA4YgDC8u7QWop3NWm0ZB/hA4OAcAB5wl9XRGGJQ6Yzo75TbhPtFckthszsQXAOrvLSf0GgSOrjlPIBWLuxFv8A26o82n6qrjo7Ws4O5a2mLxk8+SVv2m2MLWo1oeXBwkSIIgxGuaqEvKLi9rGYyUluXR638A3549Kn1F53t+u83dy0f39fQbu9cvRPgG/PHpU+osrf0GMfeViMzcVwDwAqOJ9pWbq2ky2TxBGRr0XbyVfuqBjW09zGgdTGZWeubwuOghEC/wAQzyIy+9KWVyklk6jkPvLsu8I096GYM0wPnep6EERoeO5cqDSwkO0RyyamryhalrBA8Ts+g3Ku2fTpDxPqCBuGp5R9KPuduD9EADidT+OGamFFk3wj0ejrUVvmEYAxsE5nU/QEDWBcZPhaNSckLVu3vPDn+NELVPEyOJWhDROMcyZOr1sao8L+wzaN1idDdBohAZOfmpnNnRR4CNU/CG1LCMaW+cvUkuyZrxBUNRxncp7anIk6LtRueSZUWy1xbRBSRDUPSRDVnIxCUJyaF1SAikV1oJMAEk5ADMk8AN67XouYcL2ua4atcC0jqDmgCMrhTimlQAwhchPK5CCRkKSlQc6S1jnRrhaTHWBkuBq9s7B7HdbWLAZD6n5V4mc3fNA4QwMB5ygCh7PbNq0NgbSNRuHvKb6jROeE0WwSP0TloeS8YZoF9J9pyfknaMiD3VSf4F82M0CIe0zizpDltfg50rdWfWWKW1+DnSt1Z9ZP6P8AGX14ENZ+DL68lp2w2XVuKbG0gCWvxGSG5YSN6z1l2JruI7xzGN3wcTo5AZe1a7bm2WWrWue1zg44fDHCd5VJV7d048NF5P6xa0eyU7fDT+pmb5EaJ6j00q1x7zUU2spMAyaym0DPQNaIzPQLzzZt02ttJtQ/NfUcRPJpDPc1Qba7SVrkYTDGf2Gzn+8f0vcqdriDIJBGYIyIPEFLX6lTklFcIa0+lcIy3PlnsF82oabxSIbUg4SdAVgrvam0rc/lHPHMta5h/wAwEKy2P22EBtw0g/3jRIP7zRoenotVbXVKuyWObUYcjvHQg6dCmpON/MJYYnFS0+VOCa9/7nmG2tsPuSxzw0FrcMtkTnMxuVctR202GyiW1aQwteS0t3NdEiOAInLdCy6zLoyjNqXZq0yjKCcOj1v4Bvzx6VPqLB9p65Jrs4Xdef8A3Hx7lvPgG/PHpU+ovO9tvm7uW7jXreoqug/R5rN1CzIYl7CZRhqsLSw8PeHfOEchlJ85A6JtKxxvwzAkSepH2o91xieGNGWTWgcBkAmtDp938yS48fFj2irUpbpdFfUaWmUTTzRVxYBuRl3PdPXeo2MAG6PZ96bdW2TeDcro2yzgjayVOygBm72oWrdmcLAJ3mBkhq7jOZJO8lVZXgslfCHSyWzq4gjQHyy6rtGpTORcB1Bj1Kq6Dt49FNgB0Bk7lbFsqlc3JNRL1lmC0kQct0H3KnqVwP0QVNascz9IN84PsRJsRUzaQTyIPsVzTa4OrYSlhx4+BXMqucQMug0RzqIG+Oqko7NczxOhvCffCbUoEnL26nmu61hcnEItLMippIhpQ1MqdpWSjzhMCpbei6o5rGNLnOIa1o1JJgAKCm0uIaBJJAAGpJMADmSvV+x3YU21RtxXqMNRs4WNkhriBniylwzGhGfSJILDsV2Ip2pFar+UrxloWU3EaM3l0E+L0A32XaSyp1IZUpsqN/WaCQeIOrfIq22g7BTkvjQTr5KlFy13zjJEzhzMayRChAzzTtT2ZFAGtSdNOc2nIsk7iT4hJjj11WXJXsG09nU7lhY8nC4gy04SCNDwVd2b7ENo3oe/DUow7u2u8Tg4gQXtLQCPnieOHJS0QmeYAEgkAwDBO4E6AncVe9kuy9a/qFrDgptnFVIkB0SGgSJcdeQz4T7TtTZrKlJ1HA3u3CCwQ0cd3P2qs+D/AGM+0bXoOb4BVx03x4ntexoOKMiW4Y3e5R4JIOzfYC3ta3ehzqrmgYC8CGne5oA10g7s41WyNOAoqVy2S0AzxjL1VFtPaMEmYlzmN5FrSfoXUYOTwN0aSVktvQ7thTjZO0OdGof/AIL5mZoF9BXu2Dc7H2nibBp06jDxP5MGT6r59ZoEKLjNpi2prdb2PtDltfg50rdWfWWKRFrfVaU93UcydcJImNJhM02enNSEL6/Ug4o2nwi/mqX75/0lYNE3W0KtUAVKj3gZgOJMHzQyL7FZPcg09TqrUWJW/ZOi191Ta5oc045a4SD+TduKqF1jyCCCQRoRkR5quD2yTLJLdFo9Guextq4yA9nJrsvRwKO2JsKla4u7LiXxJcQdJiAAOJXn9HtJdtECu7/Nhd/qBTbjtBdPEOrvg7hDf9ICfWpoi9yhyZ70t8ltc+C+7fbTY7BQaQS0lz43GIDeuZJ8ljkkknbY7JOTHaq1XBRR638A3549Kn1F5/2j2e8XVw6W5165141XEbl6B8A3549Kn1F5v2n2k/43ctJ0r1h5Cq5URhCUmpDWyUora0TzB0hwaXO5EiGjyxSjdi2dOiDXqGTEtbwBGRPUbuB55NZdUxRLiwPdVw5GYAA5Z6ygq1ckAHIADIcAMhzWxCuFUEl0uja01agl8B99tAPcXEZ7st24RuCHlz+SfRZlJzJ9FM0pG25N4Z3ZrlF47IadBremp5lCC3xOIHt4lF1GYnQdBBjio6bg1zhrJkear5Yv6lk+fkNoWhGuQGqna4nwtBHvPVTUZxQ46+g8lcW1FrBiHin8b0zGCwaVfs4ZXULBx5Iplgw/pSeWY9VJWLngyfLcnsoZYZjefsVq+BarMrgGyGkmN6FqXJnIny/GaPrw0Zfjoq5zwuJTw8Clt2JYKmmtX2Y7JuvKNSq2qGYHd20FpIc/DizcPmtzAkAnXLjm9m24qVKdMuwh72MLtIDnBpPtX0HXuaFKl3YwtAbAaIEAwGjlqPwVlowGVfYvsbSsmGq97KtV0eMDJmRypl2ep1yJyyC1fctaBIBIznhvWQttr0xVZSZL8zjyMhogaTkJ1KvLO9a/vHvMMaYwncYzngMwpaAptu7Ze4QRDcUSD5zCzlMuxny9cloNrX9Cq7AKbIA8L2nOdDB3jTXgqZ9nXLnBtN5aZhwaTIGWomF0iQ6legRwOU8VZWVznM6FC2Wz2sMVXCWDPDJDJz8RyAMD8SrO1NLD+TaDOhAAkmd5zzzPQLrBYtNbLpFxZ3DnnMZb1Y0WYR1VLTvgxsQGiJEEQ7zMLJ7d2pVfUZiqw0uAeymSWgawXTvAjTzURqcmN6f7PnOWJPBqrjaholzQA465uAz3CNSvOO0faLGJ0OLvY0gyWuHsWe2ntt77gvc7IOBPluAHoqq6uTWqZZYi4nkCS4nyzTVaUeuzaiqqU5L2vJ6hsACtsnaraZxOfTfUDcpwuonBkCdQw8NF4hTOQW/+DntIzZ12DUyt7j8jUnRozLHnkDM8nFCfCT2Ifs+s6rTbis6pxU6jc208RkU3EaRPhO8RvlL3pwtefJ53Wpzm5GOSXAV1QICSSSQAkkkkAJJJJACSSUlrQdUe2nTa573mGsaC5zjwAGqAwes/ALTPfO5Me4+ZYB9PovM9t2Aq161QO/OVar2xvDqjiPYQvYLK1+Rdmua9w+O3Q+aCD3TYiJ3hgLjO9zo0XmctZLzlAy/VboNN5yXVNSnmT6K7r3DEI9/XADcs7um0uEiQ0DmBv4DJVpqEmUftq6xsY1o8I8U8Tp+OqCYzIOGY/HomLrnJ4XQ/VdbOtepx8CSncuaNJb1080VY3WPKIKHp0MZkiANSYCNpCkYDS2RpBz+9LceTtbc8k5pifKFJsmgDVcSNACB5BPpsnIn7UVb04eHDoeiuhh8DdDjnbntB1KxaJIaJKnZaSyOCOtmzCjvKgGWnL6Sro/d7GoR2J72A/Fw3NxHIa+ZTYhpMRy3+aU85Pogry4PzWnLfC7c1jgvndFLgiuchiO9Vr9VZhowlp3iRyKpqrM81w1LIvNSUvhgr2FeqDaDLi3ZVa7FVw0y+CJxgeIOA0k7vuXlDCrXYe0zQqBw+aSA8bi3eY4gEkfes2LMRm+2FfNpPxkRixB4mTlmwcQ0n3q12df8AfmviyLxHdiAYGhy8xPNZ67txh7yk6Q4Yg5p1BjLkndk70/GWMqOzfiaMonwklsjmGldEEFzdd27C0RLonSFtam1XUKFImQ6qY5saQYgcd6x+0qRdULmlowEkYtMjkY3/AHhXu0KgqURVL8J7p27F4oIwgevRBbCSTTKLa23mikLdh8VZzalWoSTAdBDQN8NwzxMq0292hFrSbTpnxuaROhGVMgHmGuHtWG2hZkPxhwMBkfvYQdDukIfaFZ9eC+QctMwYAE9YAEhd7zSjqlhj9rdoq9Zxc+o7k0EgAbtFUnaFQGS4zrIJn71yuYy4b1W3FRcb3kXnqZZymWNW6LhnHUAe8BOta+EO4uETwGp+j0VMx5G9TYzocwr67uc+Sf4hy7D7u4BgaxmtV2N+FGvZM+L1qYurU5d08+JjTqGOIMt/VdlwhYStVJyUbFGos9R4ZTZPcz1w3nZO58b6de1ccyxoqgTybTxsA6QufFOyP+JufS4/215Q0Qc04gDelvTwUy4fR6r8U7Jf4m59Lj/bT/k7snAPxi5g6GLj/bXkjBicBxK3mzdkU/i5NYeHrB5RzTWn0jtzyPaTRPUZxxj65L11l2SGtzc+lx/tp7dm9kz/AOpuP/vH/wCa872hYYTocJnA48OB5qCjbYhAyI3ceaqdG2WHkz7JelJxmuUemP2b2TGtzX9ax+ou0tldlXAuFe5gb/y4Htp5rzOnssk5x55KZ+znSBJjgTMdNysjpovl5/X9iVdS+cnow2Z2UB/P3DuQNc+5itLPtTs6xaW7LsYqOEd9VmY4kuJqOHIlo9y87s9mBgnfxOZ+5HMaWiG+Z3lT6VMe8sWttnPilf5YVtS/fXqOqV6uJ7vnEwTloABk0DgAsrta7c4mmBhaDOsl3Ak/QrvuFDX2e1/zh56FErm1hLCOadNGEt0nlmabVcBhmRwIlJjntMwfTIrS0NmMZoM+JzU/cqvI5vKDu31Y8JA55N6xvRLtmsIjQ8d6t+6XDTUZZG5+Cv2ZXIJpVD4ho7iFctdvG5V11a4oI+c3MH6DyKdZ3bNJwneDx6qyKysougsrdHs0lm4PAzhw3cRvXaltJ4cSqalVzlrsxmMJ05yp7nazwILpPIQfYr1JP2h+M4vG/lk95Ua0QHAHeAQSevBV4pk5xA4lV9TWS2RwSdUb+jPnu9Ubot8+CXOtyzJdFjUHDp0H2qk2jWh8ATACIqXZiBI81XuElcz1H5Sm/VJ8QAaZU7ETS2eUSywSW1mdk7sjaLqDss2u+c3jzHB3NbW4scTKVWiTiIbUY4a5iQev3rHNsl6DsPaYeym0NDSymKcfusgEcjr1ldpHLYFtmkGMa578FR4JI3EnfnpoqmgajGjG5xaZBBOTSTAyOmQ3K67U0jUo1HGIaKYA1cDhOKeGoWTFV5oYqlR7t2Cdc4HXfzUEroW0SSzGGgjcdRrGo3zuVDVc75wy6bvNa/aFBtG2FMOkkF8EbzH2z5LGVagAjPP3rlnaZBcXH39VXVHSZUlV8lQkrkk7C6E3EuygjkSTEoVrZ7ArVGB4DQDpiMEjjpoukgyBZFNwK6s+zFUu8ZaxvEEOJ6AKS47NVm/Mc1+W/wABnhBke1XJ57O1NeSs2fZOqPDWifYBGpJ3BaO+unXDhTbLmUwB4ZhztMXTgqW12HcudBaWzqSQBHkc1tNm2TKDMLcz+k7eSma71COEhqvVRqg0vJDRsvyXdvAO+OCr6mwYMtOXA6joVocYSxhVTtlOW5iOpteolukUVrsWDLjPL71Y07QDRo9EaHtSxhcb5Cyqj5WQXuF3uET3gS7wLgtBvi653CK7wLnehAA3cLhoorvQmmoEADGimmiijUCYagQAKaKCutmMeZIIPEZFWheFG5wUp4JjJx5RRO2O4Hw1PUfSCpqFmW/OMqzc4KNxCnfIu/iLMdgj2KF7EW4hQuhVlQFUYoCxHPAUDgowBqhs1oXfiTUklacHDbNCVKqKZxNMHRJJAA19tAua9pq/nHY3A6F0R9noFmbm7YJaZgA4SDv4Zc/cupKuR3EqLi/e75z3OjSc4QFRxdrKSSrOxsFKCkkjAZEAiLeoxuZYXHmcvRdSQARTvqYMig2eefvR/wDSN/8AZ9q6kp3MjAv6Qu4J39IHLiSNzDCHDb5Tvl4pJI3MMI78uHiujbZ4pJKdzDCO/LJ4ro2weK4kjcyMHfld3FL5XdxXEkZYYO/K54rvyseK4kp3MMDhtY8UvlU8UkkbmGEd+VDxS+UjxSSRlhhC+UTxXfj5SSRlhg58eXDepJIyTg4btNNykkjIYGG4TTWXEkZA/9k=",
+      "description": "Designing",
+      "category": "Design",
+      "rating": 4.5,
+      "instructor": "anjali",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "lessons": [
+        "Intro",
+        "Content",
+        "Project"
+      ],
+      "id": "mKtpOg0u7TQ"
+    }
+  ],
+  "reviews": [],
+  "progress": [],
+  "cart": [],
+  "wishlist": [],
+  "enrollments": [
+    {
+      "userId": "Tz7FNNOpp4c",
+      "courseId": "3",
+      "id": "9V7ITcf3ryY"
+    },
+    {
+      "userId": "Tz7FNNOpp4c",
+      "courseId": "10",
+      "id": "hzAAywAU7Kg"
+    },
+    {
+      "courseId": "1",
+      "id": "rdLBu5Ypo8M"
+    },
+    {
+      "userId": "2tRGKke_lxs",
+      "courseId": "1",
+      "id": "DrjevW-iTKI"
+    },
+    {
+      "userId": "E0mH6XUVTXg",
+      "courseId": "14",
+      "id": "0fhkq5GyOw8"
+    },
+    {
+      "userId": "cRgiPsreJ00",
+      "courseId": "2",
+      "id": "L_adlhOSLCI"
+    },
+    {
+      "userId": "0DB4Bac_bZY",
+      "courseId": "1",
+      "id": "feyOjQo3yCA"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "hTtMzLk9lmA",
+      "id": "XF6YZymO-fE"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "1",
+      "id": "x5YxK9QF42A"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "autEcGjBhac"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "ubz748kd8Bo"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "nSZO1W8RykY"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "3",
+      "id": "vxN2KMkhGhY"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "Pvdq7d8DJwM"
+    },
+    {
+      "userId": "gz1jnDOENH8",
+      "courseId": "1",
+      "id": "LF96ewb4hwY"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "8",
+      "id": "8KsjwbZrLd0"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "1",
+      "id": "z8IZbF3EW1Y"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "dOBN4qVujd4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

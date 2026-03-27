@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSwap</title>
+  </head>
+
+  <body>
+    <!-- ✅ React App Root -->
+    <div id="root"></div>
+
+    <!-- ✅ Dialogflow Script -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+    <!-- ✅ Chatbot -->
+    <df-messenger
+      intent="WELCOME"
+      chat-title="SkillSwap Assistant"
+      agent-id="c970c0ab-e1b1-4b9c-8250-7dfc0f16affe"
+      language-code="en"
+    ></df-messenger>
+
+    <!-- ✅ Vite Script -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

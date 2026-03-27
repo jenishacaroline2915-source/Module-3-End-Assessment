@@ -1,0 +1,454 @@
+{
+  "users": [
+    {
+      "name": "Jenisha",
+      "email": "jeni@gmail.com",
+      "password": "1234567",
+      "phone": "8344255827",
+      "role": "instructor",
+      "avatar": "blob:http://localhost:5173/01ccebf1-3e3c-4ced-8644-4908d064280b",
+      "id": "2tRGKke_lxs"
+    },
+    {
+      "name": "Jesintha",
+      "email": "jesi@gmail.com",
+      "password": "012345",
+      "phone": "9876543210",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/4352936c-ae08-4f69-9c08-16e7c943614a",
+      "id": "E0mH6XUVTXg"
+    },
+    {
+      "name": "Sharon",
+      "email": "sha@gmail.com",
+      "password": "1234567",
+      "phone": "9632145870",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/9d05c7d5-1473-4ba9-8f86-e76c04a67b63",
+      "id": "cRgiPsreJ00"
+    },
+    {
+      "name": "Oliver",
+      "email": "oliver@gmail.com",
+      "password": "098765",
+      "phone": "9874563210",
+      "role": "instructor",
+      "avatar": "https://i.pravatar.cc/150?u=oliver@gmail.com",
+      "id": "0xzSX6t8cfw"
+    },
+    {
+      "name": "Caroline",
+      "email": "caro@gmail.com",
+      "password": "123456",
+      "phone": "8344255827",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/4da02b40-ee6d-4780-b6cd-a6429add4e7a",
+      "id": "AUchvmmtH-o"
+    },
+    {
+      "name": "caroline",
+      "email": "caro@gmail.com",
+      "password": "123456",
+      "phone": "9876543210",
+      "role": "student",
+      "avatar": "blob:http://localhost:5173/37556241-3795-4ce7-983f-e6920148847f",
+      "id": "0DB4Bac_bZY"
+    },
+    {
+      "name": "anjali",
+      "email": "anjali@gmail.com",
+      "password": "1234567",
+      "phone": "9874563210",
+      "role": "instructor",
+      "avatar": "blob:http://localhost:5173/a92cf736-3370-4f5a-b6a2-e018098c47b5",
+      "id": "gz1jnDOENH8"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": "React Complete Guide",
+      "description": "Master React from basics to advanced including hooks, routing and projects",
+      "price": 499,
+      "rating": 4.6,
+      "instructor": "John Doe",
+      "image": "https://img-c.udemycdn.com/course/750x422/567828_67d0.jpg",
+      "video": "https://www.youtube.com/embed/dGcsHMXbSOA",
+      "category": "Development",
+      "lessons": [
+        "Intro",
+        "Components",
+        "Hooks",
+        "Routing",
+        "Projects"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "JavaScript Mastery",
+      "description": "Deep dive into JavaScript, ES6+, async programming, and DOM manipulation.",
+      "price": 399,
+      "rating": 4.7,
+      "instructor": "Angela Yu",
+      "image": "https://img-c.udemycdn.com/course/750x422/851712_fc61_6.jpg",
+      "video": "https://www.youtube.com/embed/PkZNo7MFNFg",
+      "category": "Development",
+      "lessons": [
+        "Basics",
+        "DOM",
+        "ES6",
+        "Async JS",
+        "Projects"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Full Stack Web Dev",
+      "description": "Learn frontend and backend with real-world full-stack projects.",
+      "price": 699,
+      "rating": 4.8,
+      "instructor": "Maximilian",
+      "image": "https://img-c.udemycdn.com/course/750x422/1565838_e54e_16.jpg",
+      "video": "https://www.youtube.com/embed/nu_pCVPKzTk",
+      "category": "Development",
+      "lessons": [
+        "HTML",
+        "CSS",
+        "JS",
+        "Node",
+        "MongoDB"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Python Bootcamp",
+      "description": "Complete Python course covering basics, OOP, and automation.",
+      "price": 499,
+      "rating": 4.5,
+      "instructor": "Jose Portilla",
+      "image": "https://img-c.udemycdn.com/course/750x422/629302_8a2d_2.jpg",
+      "video": "https://www.youtube.com/embed/_uQrJ0TkZlc",
+      "category": "Development",
+      "lessons": [
+        "Basics",
+        "OOP",
+        "Automation",
+        "Projects"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "UI/UX Design Masterclass",
+      "description": "Design stunning UI/UX using Figma and real-world case studies.",
+      "price": 349,
+      "rating": 4.4,
+      "instructor": "Sarah Johnson",
+      "image": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e",
+      "video": "https://www.youtube.com/embed/c9Wg6Cb_YlU",
+      "category": "Design",
+      "lessons": [
+        "Figma",
+        "UX Principles",
+        "Wireframes",
+        "Prototyping"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Data Science & Machine Learning",
+      "description": "Learn data analysis, ML algorithms, and AI fundamentals.",
+      "price": 799,
+      "rating": 4.7,
+      "instructor": "Andrew Ng",
+      "image": "https://img-c.udemycdn.com/course/750x422/903744_8eb2.jpg",
+      "video": "https://www.youtube.com/embed/X3paOmcrTjQ",
+      "category": "Development",
+      "lessons": [
+        "Pandas",
+        "ML",
+        "AI",
+        "Projects"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Node.js API Development",
+      "description": "Build REST APIs using Node, Express, JWT, and MongoDB.",
+      "price": 449,
+      "rating": 4.6,
+      "instructor": "Brad Traversy",
+      "image": "https://img-c.udemycdn.com/course/750x422/1879018_95b6.jpg",
+      "video": "https://www.youtube.com/embed/Oe421EPjeBE",
+      "category": "Development",
+      "lessons": [
+        "Express",
+        "JWT",
+        "MongoDB",
+        "Auth"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Cyber Security Fundamentals",
+      "description": "Learn ethical hacking, security tools, and network protection.",
+      "price": 599,
+      "rating": 4.5,
+      "instructor": "David Bombal",
+      "image": "https://img-c.udemycdn.com/course/750x422/1463348_52a4.jpg",
+      "video": "https://www.youtube.com/embed/3Kq1MIfTWCE",
+      "category": "Development",
+      "lessons": [
+        "Basics",
+        "Networking",
+        "Security Tools"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Android App Development",
+      "description": "Build Android apps using Kotlin and modern UI techniques.",
+      "price": 499,
+      "rating": 4.4,
+      "instructor": "Google Dev Team",
+      "image": "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb",
+      "video": "https://www.youtube.com/embed/fis26HvvDII",
+      "category": "Development",
+      "lessons": [
+        "Kotlin",
+        "UI",
+        "Apps"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "DevOps Essentials",
+      "description": "Master Docker, CI/CD pipelines, and cloud deployment.",
+      "price": 699,
+      "rating": 4.6,
+      "instructor": "DevOps Pro",
+      "image": "https://img-c.udemycdn.com/course/750x422/1565838_e54e_16.jpg",
+      "video": "https://www.youtube.com/embed/0yWAtQ6wYNM",
+      "category": "Business",
+      "lessons": [
+        "Docker",
+        "CI/CD",
+        "AWS"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "AI Engineer Bootcamp 2026",
+      "description": "Master AI, ML, NLP with real-world projects.",
+      "price": 529,
+      "rating": 4.6,
+      "instructor": "Andrew Ng",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Development",
+      "lessons": [
+        "AI Intro",
+        "ML",
+        "Deep Learning",
+        "NLP"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Graphic Design Bootcamp",
+      "description": "Learn Photoshop, Illustrator and branding design.",
+      "price": 399,
+      "rating": 4.5,
+      "instructor": "Emily Clark",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Design",
+      "lessons": [
+        "Photoshop",
+        "Illustrator",
+        "Branding"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Digital Marketing Mastery",
+      "description": "SEO, Ads, Social media marketing and growth strategies.",
+      "price": 599,
+      "rating": 4.5,
+      "instructor": "Neil Patel",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Business",
+      "lessons": [
+        "SEO",
+        "Ads",
+        "Social Media"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Startup Business Strategy",
+      "description": "Learn how to build and scale startups.",
+      "price": 699,
+      "rating": 4.6,
+      "instructor": "Elon Mentor",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Business",
+      "lessons": [
+        "Idea",
+        "Funding",
+        "Scaling"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Advanced CSS & Animations",
+      "description": "Master animations, flexbox, grid, and responsive design.",
+      "price": 449,
+      "rating": 4.7,
+      "instructor": "Kevin Powell",
+      "image": "https://images.unsplash.com/photo-1505685296765-3a2736de412f",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "category": "Design",
+      "lessons": [
+        "Flexbox",
+        "Grid",
+        "Animations"
+      ]
+    },
+    {
+      "title": "Software Testing",
+      "price": "999",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYySVA_0b2zpSH2YahrV5KyZfj8lGPVxPj-w&s",
+      "description": "Quality Assurance & Reliability,Requirement Validation,Risk Mitigation,Continuous Improvement",
+      "rating": 4.5,
+      "instructor": "You",
+      "category": "Development",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "lessons": [
+        "Intro",
+        "Content",
+        "Project"
+      ],
+      "id": "hTtMzLk9lmA"
+    },
+    {
+      "title": "Full Stack Development[MERN]",
+      "price": "999",
+      "image": "https://cdn2.percipio.com/public/b/7604763e-d5c6-4f38-8a67-a4a8bcae2df2/image001.jpg",
+      "description": "Frontend,Backend",
+      "rating": 4.5,
+      "instructor": "You",
+      "category": "Development",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "lessons": [
+        "Intro",
+        "Content",
+        "Project"
+      ],
+      "id": "sTGg5tCzo08"
+    },
+    {
+      "title": "canva",
+      "price": "799",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8aR9bsaOd2toL853A8ce27iTKYiIo6tac7g&s",
+      "description": "designing,marketing",
+      "category": "Design",
+      "rating": 4.5,
+      "instructor": "anjali",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "lessons": [
+        "Intro",
+        "Content",
+        "Project"
+      ],
+      "id": "gRXveB-2x94"
+    }
+  ],
+  "reviews": [],
+  "progress": [],
+  "cart": [],
+  "wishlist": [],
+  "enrollments": [
+    {
+      "userId": "Tz7FNNOpp4c",
+      "courseId": "3",
+      "id": "9V7ITcf3ryY"
+    },
+    {
+      "userId": "Tz7FNNOpp4c",
+      "courseId": "10",
+      "id": "hzAAywAU7Kg"
+    },
+    {
+      "courseId": "1",
+      "id": "rdLBu5Ypo8M"
+    },
+    {
+      "userId": "2tRGKke_lxs",
+      "courseId": "1",
+      "id": "DrjevW-iTKI"
+    },
+    {
+      "userId": "E0mH6XUVTXg",
+      "courseId": "14",
+      "id": "0fhkq5GyOw8"
+    },
+    {
+      "userId": "cRgiPsreJ00",
+      "courseId": "2",
+      "id": "L_adlhOSLCI"
+    },
+    {
+      "userId": "0DB4Bac_bZY",
+      "courseId": "1",
+      "id": "feyOjQo3yCA"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "hTtMzLk9lmA",
+      "id": "XF6YZymO-fE"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "1",
+      "id": "x5YxK9QF42A"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "autEcGjBhac"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "ubz748kd8Bo"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "nSZO1W8RykY"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "3",
+      "id": "vxN2KMkhGhY"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "2",
+      "id": "Pvdq7d8DJwM"
+    },
+    {
+      "userId": "gz1jnDOENH8",
+      "courseId": "1",
+      "id": "LF96ewb4hwY"
+    },
+    {
+      "userId": "AUchvmmtH-o",
+      "courseId": "8",
+      "id": "8KsjwbZrLd0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
